@@ -197,7 +197,8 @@ nav ul li a:hover {
     line-height: 1.8;
 }
 
-
+/*Commented The Below Code Since The members are not confirmed*/
+/*Might Remove Later on if not required*/
 /* Board Members Section */
 /* .board-members {
     padding: 80px 0;
@@ -336,5 +337,3 @@ footer p {
         font-size: 1.8rem;
     }
 }
-
-/*comment to test git commit*/
